@@ -5,24 +5,7 @@
 ```text
 task1/
 ├── 工程/
-│   ├── Core/
-│   │   ├── Inc/                     # 头文件
-│   │   └── Src/                     # 源文件
-│   ├── Drivers/
-│   ├── Middlewares/
-│   │   └── Third_Party/
-│   │       └── FreeRTOS/
-│   ├── MDK-ARM/
-│   │   ├── LED.uvprojx              # Keil 工程文件
-│   │   ├── LED.uvoptx               # Keil 工程选项
-│   │   ├── startup_stm32f103xb.s    # 启动文件
-│   │   ├── DebugConfig/
-│   │   └── RTE/
-│   ├── LED.ioc                      # STM32CubeMX 工程配置
-│   └── .mxproject                   # CubeMX 工程元数据
 └── 辅助文件/
-    ├── CRC.py                       # PC 端生成协议帧的脚本
-    └── LED_period.png               # LED 波形截图
 ```
 
 ## 辅助文件说明
