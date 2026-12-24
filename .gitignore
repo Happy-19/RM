@@ -1,38 +1,38 @@
 # Keil MDK-ARM build output
-MDK-ARM/LED/
-MDK-ARM/*.uvguix.*
-MDK-ARM/*.uvguix
-MDK-ARM/*.lst
-MDK-ARM/*.map
-MDK-ARM/*.hex
-MDK-ARM/*.bin
-MDK-ARM/*.axf
-MDK-ARM/*.dep
-MDK-ARM/*.bak
-MDK-ARM/*.o
-MDK-ARM/*.d
-MDK-ARM/*.crf
-MDK-ARM/*.lnp
-MDK-ARM/*.tra
-MDK-ARM/*.plg
-MDK-ARM/*.fed
-MDK-ARM/*.iex
-MDK-ARM/*.sct
-MDK-ARM/*.build_log.htm
-MDK-ARM/*.htm
-MDK-ARM/*.scvd
-MDK-ARM/*.__i
+工程/MDK-ARM/LED/
+工程/MDK-ARM/*.uvguix.*
+工程/MDK-ARM/*.uvguix
+工程/MDK-ARM/*.lst
+工程/MDK-ARM/*.map
+工程/MDK-ARM/*.hex
+工程/MDK-ARM/*.bin
+工程/MDK-ARM/*.axf
+工程/MDK-ARM/*.dep
+工程/MDK-ARM/*.bak
+工程/MDK-ARM/*.o
+工程/MDK-ARM/*.d
+工程/MDK-ARM/*.crf
+工程/MDK-ARM/*.lnp
+工程/MDK-ARM/*.tra
+工程/MDK-ARM/*.plg
+工程/MDK-ARM/*.fed
+工程/MDK-ARM/*.iex
+工程/MDK-ARM/*.sct
+工程/MDK-ARM/*.build_log.htm
+工程/MDK-ARM/*.htm
+工程/MDK-ARM/*.scvd
+工程/MDK-ARM/*.__i
 
 # Unused CMSIS components (not referenced by this Keil project)
 # Kept in the local working tree, but not pushed to GitHub.
-Drivers/CMSIS/Core/
-Drivers/CMSIS/Core_A/
-Drivers/CMSIS/docs/
-Drivers/CMSIS/DSP/
-Drivers/CMSIS/Lib/
-Drivers/CMSIS/NN/
-Drivers/CMSIS/RTOS/
-Drivers/CMSIS/RTOS2/
+工程/Drivers/CMSIS/Core/
+工程/Drivers/CMSIS/Core_A/
+工程/Drivers/CMSIS/docs/
+工程/Drivers/CMSIS/DSP/
+工程/Drivers/CMSIS/Lib/
+工程/Drivers/CMSIS/NN/
+工程/Drivers/CMSIS/RTOS/
+工程/Drivers/CMSIS/RTOS2/
 
 # Generic build outputs
 *.o
